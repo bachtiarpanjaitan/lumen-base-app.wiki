@@ -1,0 +1,1 @@
+See more details on this page: [lumen-base-app wiki](https://github.com/Bataxdev/lumen-base-app/wiki)
